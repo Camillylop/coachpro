@@ -18,7 +18,7 @@ const CTASection = () => {
             SUA PERFORMANCE?
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground mb-10 max-w-2xl mx-auto">
-            Dê o primeiro passo em direção aos seus melhores resultados. Agende sua avaliação e descubra como a nutrição estratégica pode impulsionar seu desempenho.
+            Dê o primeiro passo em direção ao seu melhor físico. Agende sua avaliação e descubra como o treino estratégico pode mudar sua vida.
           </p>
           <Button variant="hero" size="xl" className="group" asChild>
             <a href="#contato">

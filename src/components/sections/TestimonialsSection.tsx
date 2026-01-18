@@ -4,25 +4,25 @@ const testimonials = [
   {
     name: 'Lucas Ferreira',
     sport: 'Crossfit',
-    text: 'Minha performance nos WODs melhorou absurdamente. Recuperação mais rápida e energia para treinar pesado todos os dias.',
+    text: 'Minha técnica no LPO melhorou 100%. Finalmente consegui bater meus PRs sem sentir dores na lombar.',
     rating: 5,
   },
   {
     name: 'Marina Santos',
     sport: 'Corrida',
-    text: 'Consegui baixar meu tempo na maratona em 15 minutos. A estratégia de nutrição pré e pós-treino foi um divisor de águas.',
+    text: 'O trabalho de fortalecimento específico para corredores me livrou da canelite e melhorou meu pace.',
     rating: 5,
   },
   {
     name: 'Rafael Costa',
     sport: 'Musculação',
-    text: 'Em 4 meses ganhei 6kg de massa magra sem acumular gordura. Plano prático que encaixou perfeitamente na minha rotina.',
+    text: 'Treinava há anos sem ver mudança. Com o ajuste de volume e técnica, ganhei 5kg de massa em 3 meses.',
     rating: 5,
   },
   {
     name: 'Juliana Mendes',
-    sport: 'Triathlon',
-    text: 'A periodização nutricional para competições mudou completamente meus resultados. Me sinto muito mais preparada.',
+    sport: 'Funcional',
+    text: 'Nunca imaginei que conseguiria fazer barra fixa. A progressão foi perfeita e hoje faço séries completas.',
     rating: 5,
   },
 ];
@@ -40,7 +40,7 @@ const TestimonialsSection = () => {
             ATLETAS QUE <span className="text-gradient">EVOLUÍRAM</span>
           </h2>
           <p className="text-lg text-muted-foreground">
-            Histórias reais de pessoas que transformaram sua performance através da nutrição estratégica.
+            Histórias reais de pessoas que transformaram seu físico e performance através do treinamento sério.
           </p>
         </div>
 

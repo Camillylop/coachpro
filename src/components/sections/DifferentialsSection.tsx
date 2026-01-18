@@ -3,33 +3,33 @@ import { Zap, Users, BarChart3, HeartHandshake, Microscope, Clock } from 'lucide
 const differentials = [
   {
     icon: Zap,
-    title: 'Foco em Treino Real',
-    description: 'Planos baseados na sua rotina de treinos, periodização e objetivos específicos.',
+    title: 'Foco em Performance Real',
+    description: 'Treinos desenhados para gerar adaptações fisiológicas reais: força, potência e resistência.',
   },
   {
     icon: Microscope,
-    title: 'Base Científica',
-    description: 'Estratégias fundamentadas em evidências e atualizadas conforme a ciência evolui.',
+    title: 'Biomecânica Aplicada',
+    description: 'Análise detalhada do movimento para prevenir lesões e maximizar a eficiência de cada repetição.',
   },
   {
     icon: BarChart3,
-    title: 'Resultados Mensuráveis',
-    description: 'Acompanhamento com métricas claras de composição corporal e performance.',
+    title: 'Progressão de Carga',
+    description: 'Planejamento de longo prazo para garantir que você nunca estagne nos seus resultados.',
   },
   {
     icon: HeartHandshake,
-    title: 'Suporte Contínuo',
-    description: 'Comunicação direta para dúvidas e ajustes sempre que você precisar.',
+    title: 'Técnica e Segurança',
+    description: 'Acompanhamento rigoroso da execução dos movimentos para garantir longevidade no esporte.',
   },
   {
     icon: Users,
-    title: 'Experiência com Atletas',
-    description: 'Anos de experiência atendendo praticantes de diversas modalidades esportivas.',
+    title: 'Experiência Prática',
+    description: 'Anos de experiência no chão da academia, treinando desde iniciantes até atletas.',
   },
   {
     icon: Clock,
-    title: 'Praticidade',
-    description: 'Planos alimentares adaptados à sua rotina, sem receitas complexas ou irreais.',
+    title: 'Otimização de Tempo',
+    description: 'Treinos eficientes que entregam resultado máximo no tempo que você tem disponível.',
   },
 ];
 
@@ -46,7 +46,7 @@ const DifferentialsSection = () => {
             POR QUE <span className="text-gradient">ESCOLHER</span> MEU TRABALHO?
           </h2>
           <p className="text-lg text-muted-foreground">
-            Mais do que prescrever dietas, meu foco é construir uma estratégia nutricional que funciona para o seu estilo de vida e seus objetivos.
+            Mais do que passar exercícios, meu foco é construir um corpo forte, funcional e estético através de uma metodologia sólida.
           </p>
         </div>
 

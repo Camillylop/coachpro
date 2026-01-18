@@ -18,7 +18,6 @@ const Header = () => {
     { label: 'Início', href: '#inicio' },
     { label: 'Método', href: '#metodo' },
     { label: 'Serviços', href: '#servicos' },
-    { label: 'Ferramentas', href: '#calculadora' },
     { label: 'Resultados', href: '#resultados' },
     { label: 'Contato', href: '#contato' },
   ];
@@ -32,8 +31,8 @@ const Header = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <a href="#inicio" className="font-display text-2xl font-bold tracking-tight">
-            <span className="text-foreground">NUTRI</span>
-            <span className="text-gradient">SPORT</span>
+            <span className="text-foreground">COACH</span>
+            <span className="text-gradient">PRO</span>
           </a>
 
           {/* Desktop Navigation */}

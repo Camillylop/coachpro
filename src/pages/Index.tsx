@@ -10,7 +10,6 @@ import TestimonialsSection from '@/components/sections/TestimonialsSection';
 import CTASection from '@/components/sections/CTASection';
 import ContactSection from '@/components/sections/ContactSection';
 import FAQSection from '@/components/sections/FAQSection';
-import CalorieCalculator from '@/components/tools/CalorieCalculator';
 
 const Index = () => {
   return (
@@ -20,7 +19,6 @@ const Index = () => {
       <MethodSection />
       <AudienceSection />
       <ServicesSection />
-      <CalorieCalculator />
       <DifferentialsSection />
       <FAQSection />
       <TestimonialsSection />

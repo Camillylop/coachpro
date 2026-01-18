@@ -3,21 +3,21 @@ import { Check, Video, MapPin } from 'lucide-react';
 
 const services = [
   {
-    title: 'Consulta Nutricional Esportiva',
-    description: 'Avaliação completa com análise de composição corporal, histórico alimentar e definição de metas.',
-    features: ['Avaliação completa', 'Plano alimentar', 'Orientações de suplementação'],
+    title: 'Consultoria Online',
+    description: 'Programação de treinos completa via app, com vídeos explicativos e suporte para dúvidas.',
+    features: ['Treino personalizado via App', 'Análise de vídeos de execução', 'Suporte via WhatsApp', 'Ajustes mensais'],
     highlight: false,
   },
   {
-    title: 'Acompanhamento Mensal',
-    description: 'Programa completo com consultas mensais, ajustes de plano e suporte contínuo para resultados sustentáveis.',
-    features: ['Consultas mensais', 'Ajustes contínuos', 'Suporte via WhatsApp', 'Estratégias pré/pós-treino'],
+    title: 'Personal Presencial',
+    description: 'Acompanhamento presencial exclusivo para garantir intensidade e técnica perfeita em cada repetição.',
+    features: ['Atendimento exclusivo', 'Correção em tempo real', 'Motivação constante', 'Avaliação física periódica'],
     highlight: true,
   },
   {
-    title: 'Plano de Performance',
-    description: 'Para atletas que buscam otimização máxima com periodização nutricional e estratégias avançadas.',
-    features: ['Periodização nutricional', 'Estratégia para competição', 'Suporte intensivo', 'Ajustes semanais'],
+    title: 'Planilha Híbrida',
+    description: 'Combinação de aulas presenciais pontuais para correção técnica com planilha para treino autônomo.',
+    features: ['1 encontro presencial/mês', 'Planilha completa', 'Análise de execução', 'Revisão de metas'],
     highlight: false,
   },
 ];
@@ -57,8 +57,8 @@ const ServicesSection = () => {
             <div
               key={service.title}
               className={`relative rounded-2xl p-8 border transition-all duration-300 hover:-translate-y-2 ${service.highlight
-                  ? 'bg-gradient-card border-primary/50 shadow-glow'
-                  : 'bg-gradient-card border-border/50 hover:border-primary/30'
+                ? 'bg-gradient-card border-primary/50 shadow-glow'
+                : 'bg-gradient-card border-border/50 hover:border-primary/30'
                 }`}
             >
               {service.highlight && (

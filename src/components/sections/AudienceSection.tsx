@@ -3,23 +3,23 @@ import { Dumbbell, Flame, TrendingDown, Battery } from 'lucide-react';
 const audiences = [
   {
     icon: Dumbbell,
-    title: 'Quer Melhorar Performance',
-    description: 'Atletas e praticantes que buscam atingir seu potencial máximo em treinos e competições.',
+    title: 'Quer Ganhar Força',
+    description: 'Para quem busca não apenas estética, mas um corpo funcional, forte e resiliente.',
   },
   {
     icon: Flame,
-    title: 'Busca Hipertrofia ou Definição',
-    description: 'Quem deseja ganhar massa muscular com qualidade ou conquistar uma definição corporal marcante.',
+    title: 'Hipertrofia e Definição',
+    description: 'Quem deseja construir massa muscular sólida e reduzir percentual de gordura com estratégia.',
   },
   {
     icon: TrendingDown,
-    title: 'Treina Mas Não Evolui',
-    description: 'Pessoas dedicadas ao treino que sentem que a nutrição está limitando seus resultados.',
+    title: 'Estagnou nos Resultados',
+    description: 'Praticantes que treinam há tempos mas não veem mais evolução no espelho ou nas cargas.',
   },
   {
     icon: Battery,
-    title: 'Precisa de Recuperação',
-    description: 'Atletas que enfrentam fadiga excessiva, lesões recorrentes ou recuperação lenta.',
+    title: 'Prevenção de Lesões',
+    description: 'Quem precisa fortalecer articulações e corrigir desequilíbrios musculares para treinar sem dor.',
   },
 ];
 
@@ -36,7 +36,7 @@ const AudienceSection = () => {
             ESSE PROGRAMA É PARA <span className="text-gradient">VOCÊ?</span>
           </h2>
           <p className="text-lg text-muted-foreground">
-            Se você se identifica com alguma dessas situações, a nutrição esportiva pode ser o diferencial que falta para você alcançar o próximo nível.
+            Se você se identifica com alguma dessas situações, um planejamento de treino profissional é o que falta para você evoluir.
           </p>
         </div>
 
@@ -62,7 +62,7 @@ const AudienceSection = () => {
           ))}
         </div>
       </div>
-    </section>
+    </section >
   );
 };
 

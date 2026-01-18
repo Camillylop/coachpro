@@ -7,24 +7,24 @@ import {
 
 const faqs = [
     {
-        question: "Preciso tomar suplementos?",
-        answer: "Nem sempre. A suplementação é uma ferramenta complementar e só é prescrita se houver necessidade real e comprovada, após ajuste da alimentação base. O foco sempre será comida de verdade."
+        question: "Preciso treinar em uma academia específica?",
+        answer: "Não. O treino é adaptado para o local onde você treina, seja academia comercial, box de crossfit ou condomínio. O importante é termos acesso aos equipamentos necessários."
     },
     {
-        question: "Como funciona a avaliação de composição corporal?",
-        answer: "Utilizamos o protocolo de dobras cutâneas (adipômetro) ou bioimpedância, dependendo do caso. Ambos são métodos eficazes para estimar percentual de gordura e massa muscular."
+        question: "Como funciona a consultoria online?",
+        answer: "Você recebe seu treino via aplicativo com vídeos de todos os exercícios. Você filma suas execuções principais, me envia e eu faço a correção técnica e ajustes de carga."
     },
     {
-        question: "O plano alimentar tem receitas difíceis?",
-        answer: "Não! O plano é montado de acordo com a sua rotina e disponibilidade de tempo. Priorizo preparações práticas e acessíveis para garantir que você consiga seguir a dieta."
+        question: "Serve para iniciantes?",
+        answer: "Com certeza! O iniciante é quem mais precisa de orientação para aprender a base correta e evitar vícios de movimento que podem causar lesões no futuro."
     },
     {
-        question: "Com que frequência devo retornar?",
-        answer: "Depende do seu objetivo e plano escolhido. Geralmente, recomendamos retornos mensais ou a cada 45 dias para ajustes finos e avaliação de progresso."
+        question: "Com que frequência o treino muda?",
+        answer: "Geralmente a cada 4 a 6 semanas, dependendo da sua adaptação e da fase da periodização. O objetivo é manter o estímulo sempre eficiente."
     },
     {
-        question: "Atende vegetarianos e veganos?",
-        answer: "Sim! É perfeitamente possível ter alta performance esportiva com uma dieta vegetariana ou vegana, desde que haja o aporte correto de proteínas e nutrientes, o que faremos juntos."
+        question: "Quanto tempo para ver resultados?",
+        answer: "Isso varia de pessoa para pessoa, mas com constância nos treinos e seguindo o protocolo, você começará a sentir aumento de força e resistência já nas primeiras 4 semanas."
     }
 ]
 

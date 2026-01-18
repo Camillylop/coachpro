@@ -4,26 +4,26 @@ const steps = [
   {
     icon: ClipboardCheck,
     number: '01',
-    title: 'Avaliação Completa',
-    description: 'Análise detalhada do seu corpo, rotina de treinos, objetivos e histórico alimentar para entender suas necessidades únicas.',
+    title: 'Avaliação Física',
+    description: 'Análise biomecânica, testes de força e mobilidade para identificar seus pontos fortes e limitações.',
   },
   {
     icon: Target,
     number: '02',
-    title: 'Estratégia Personalizada',
-    description: 'Desenvolvimento de um plano alimentar estratégico alinhado com seu tipo de treino, horários e metas de performance.',
+    title: 'Periodização de Treino',
+    description: 'Planejamento estratégico de mesociclos focado em progressão de carga e técnica correta.',
   },
   {
     icon: Utensils,
     number: '03',
-    title: 'Implementação Guiada',
-    description: 'Acompanhamento próximo durante a implementação, com orientações práticas de pré e pós-treino.',
+    title: 'Execução e Técnica',
+    description: 'Correção postural e ajustes de execução para garantir segurança e máxima eficiência muscular.',
   },
   {
     icon: TrendingUp,
     number: '04',
-    title: 'Ajustes Contínuos',
-    description: 'Monitoramento constante e ajustes baseados na sua evolução, garantindo resultados progressivos.',
+    title: 'Monitoramento Contínuo',
+    description: 'Ajustes semanais de volume e intensidade baseados na sua resposta fisiológica e recuperação.',
   },
 ];
 
@@ -40,7 +40,7 @@ const MethodSection = () => {
             MEU <span className="text-gradient">MÉTODO</span> DE TRABALHO
           </h2>
           <p className="text-lg text-muted-foreground">
-            Um processo estruturado e comprovado para transformar sua alimentação em combustível de alta performance.
+            Um processo estruturado para transformar seu corpo através de treino inteligente e esforço direcionado.
           </p>
         </div>
 
@@ -73,7 +73,7 @@ const MethodSection = () => {
           ))}
         </div>
       </div>
-    </section>
+    </section >
   );
 };
 

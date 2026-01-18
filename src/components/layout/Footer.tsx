@@ -10,13 +10,13 @@ const Footer = () => {
           {/* Logo & Info */}
           <div>
             <a href="#inicio" className="font-display text-2xl font-bold tracking-tight inline-block mb-3">
-              <span className="text-foreground">NUTRI</span>
-              <span className="text-gradient">SPORT</span>
+              <span className="text-foreground">COACH</span>
+              <span className="text-gradient">PRO</span>
             </a>
             <p className="text-muted-foreground text-sm">
-              Dra. Carolina Silva<br />
-              CRN-3 12345<br />
-              Especialista em Nutrição Esportiva
+              Carlos Silva<br />
+              CREF 012345-G/SP<br />
+              Treinador de Alta Performance
             </p>
           </div>
 
@@ -31,9 +31,6 @@ const Footer = () => {
             <a href="#servicos" className="text-muted-foreground hover:text-primary transition-colors text-sm">
               Serviços
             </a>
-            <a href="#calculadora" className="text-muted-foreground hover:text-primary transition-colors text-sm">
-              Calculadora
-            </a>
             <a href="#resultados" className="text-muted-foreground hover:text-primary transition-colors text-sm">
               Resultados
             </a>
@@ -45,7 +42,7 @@ const Footer = () => {
           {/* Social Links */}
           <div className="flex justify-center md:justify-end gap-4">
             <a
-              href="https://instagram.com/nutrisport"
+              href="https://instagram.com/coachpro"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-secondary/80 transition-colors"
@@ -54,7 +51,7 @@ const Footer = () => {
               <Instagram className="w-5 h-5" />
             </a>
             <a
-              href="https://youtube.com/@nutrisport"
+              href="https://youtube.com/@coachpro"
               target="_blank"
               rel="noopener noreferrer"
               className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-secondary/80 transition-colors"
@@ -63,7 +60,7 @@ const Footer = () => {
               <Youtube className="w-5 h-5" />
             </a>
             <a
-              href="mailto:contato@nutrisport.com.br"
+              href="mailto:contato@coachpro.com.br"
               className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-secondary/80 transition-colors"
               aria-label="E-mail"
             >
@@ -75,7 +72,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="mt-10 pt-8 border-t border-border/30 text-center">
           <p className="text-muted-foreground text-sm">
-            © {currentYear} NutriSport. Todos os direitos reservados.
+            © {currentYear} COACHPRO. Todos os direitos reservados.
           </p>
         </div>
       </div>

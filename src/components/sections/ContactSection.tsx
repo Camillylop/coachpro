@@ -2,9 +2,8 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { MessageCircle, Mail, MapPin, Instagram, Send } from 'lucide-react';
+import { MessageCircle, Mail, MapPin, Instagram, Send, User } from 'lucide-react';
 import { toast } from 'sonner';
-import nutritionistImage from '@/assets/nutritionist-portrait.jpg';
 
 const ContactSection = () => {
   const [formData, setFormData] = useState({
@@ -21,7 +20,7 @@ const ContactSection = () => {
   };
 
   const handleWhatsApp = () => {
-    const message = encodeURIComponent('Olá! Gostaria de agendar uma avaliação nutricional esportiva.');
+    const message = encodeURIComponent('Olá! Gostaria de agendar uma avaliação de treino.');
     window.open(`https://wa.me/5511999999999?text=${message}`, '_blank');
   };
 
@@ -47,25 +46,23 @@ const ContactSection = () => {
             {/* Nutritionist Card */}
             <div className="bg-gradient-card rounded-2xl p-8 border border-border/50 mb-8">
               <div className="flex items-center gap-6 mb-6">
-                <img
-                  src={nutritionistImage}
-                  alt="Nutricionista Esportiva"
-                  className="w-24 h-24 rounded-xl object-cover"
-                />
+                <div className="w-24 h-24 rounded-xl bg-primary/10 flex items-center justify-center">
+                  <User className="w-12 h-12 text-primary" />
+                </div>
                 <div>
                   <h3 className="font-display text-2xl font-bold">
-                    Dra. Carolina Silva
+                    Carlos Silva
                   </h3>
                   <p className="text-primary font-medium">
-                    Nutricionista Esportiva
+                    Treinador de Alta Performance
                   </p>
                   <p className="text-muted-foreground text-sm">
-                    CRN-3 12345
+                    CREF 012345-G/SP
                   </p>
                 </div>
               </div>
               <p className="text-muted-foreground leading-relaxed">
-                Especialista em nutrição esportiva com mais de 8 anos de experiência atendendo atletas de diversas modalidades. Minha missão é ajudar você a alcançar seu máximo potencial através da alimentação estratégica.
+                Especialista em biomecânica e fisiologia do exercício com mais de 10 anos de experiência. Minha missão é levar seu corpo ao limite da performance com segurança e inteligência.
               </p>
             </div>
 
@@ -83,20 +80,20 @@ const ContactSection = () => {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <a
-                  href="mailto:contato@nutrisport.com.br"
+                  href="mailto:contato@coachpro.com.br"
                   className="flex items-center gap-3 p-4 rounded-xl bg-gradient-card border border-border/50 hover:border-primary/30 transition-colors"
                 >
                   <Mail className="w-5 h-5 text-primary" />
-                  <span className="text-sm text-foreground/80">contato@nutrisport.com.br</span>
+                  <span className="text-sm text-foreground/80">contato@coachpro.com.br</span>
                 </a>
                 <a
-                  href="https://instagram.com/nutrisport"
+                  href="https://instagram.com/coachpro"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 p-4 rounded-xl bg-gradient-card border border-border/50 hover:border-primary/30 transition-colors"
                 >
                   <Instagram className="w-5 h-5 text-primary" />
-                  <span className="text-sm text-foreground/80">@nutrisport</span>
+                  <span className="text-sm text-foreground/80">@coachpro</span>
                 </a>
               </div>
 
